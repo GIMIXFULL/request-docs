@@ -14,6 +14,15 @@
 
 ## Установка
 
+Склонируйте репозиторий и перейдите в папку проекта:
+
+```bash
+git clone https://github.com/GIMIXFULL/request-docs.git
+cd request-docs
+```
+
+Установите зависимости:
+
 ```bash
 npm install
 ```
